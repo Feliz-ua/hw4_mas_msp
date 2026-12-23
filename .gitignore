@@ -1,0 +1,20 @@
+# Віртуальне середовище
+.venv/
+venv/
+
+# Секрети та конфігурація
+.env
+.env.local
+
+# Кеш Python і тестів
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Артефакти evals / IDE / ОС
+.deepeval/
+.vscode/
+.DS_Store
+Thumbs.db
