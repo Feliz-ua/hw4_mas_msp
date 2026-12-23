@@ -10,3 +10,6 @@ langgraph>=0.4.0
 langchain>=0.3.0
 langchain-openai>=0.3.0
 langchain-mcp-adapters>=0.1.0
+
+# CrewAI + LiteLLM для OpenRouter (Крок 6)
+crewai[litellm]>=1.0.0

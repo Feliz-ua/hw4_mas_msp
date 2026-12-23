@@ -8,5 +8,15 @@
     "estimated_cost_usd": 0.001063,
     "duration_sec": 58.45,
     "timestamp": "2026-12-23T20:40:29.746063+00:00"
+  },
+  "crewai": {
+    "framework": "crewai",
+    "model": "openai/gpt-4o-mini",
+    "prompt_tokens": 44805,
+    "completion_tokens": 11330,
+    "total_tokens": 56135,
+    "estimated_cost_usd": 0.013519,
+    "duration_sec": 98.86,
+    "timestamp": "2026-12-23T20:51:31.627723+00:00"
   }
 }
