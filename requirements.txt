@@ -11,5 +11,8 @@ langchain>=0.3.0
 langchain-openai>=0.3.0
 langchain-mcp-adapters>=0.1.0
 
-# CrewAI + LiteLLM для OpenRouter (Крок 6)
+# CrewAI + LiteLLM для OpenRouter 
 crewai[litellm]>=1.0.0
+
+# Google ADK — третій фреймворк 
+google-adk>=1.0.0
