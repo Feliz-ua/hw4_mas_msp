@@ -2,12 +2,12 @@
   "langgraph": {
     "framework": "langgraph",
     "model": "openai/gpt-4o-mini",
-    "prompt_tokens": 2023,
-    "completion_tokens": 1266,
-    "total_tokens": 3289,
-    "estimated_cost_usd": 0.001063,
-    "duration_sec": 58.45,
-    "timestamp": "2026-12-23T20:40:29.746063+00:00"
+    "prompt_tokens": 1935,
+    "completion_tokens": 1229,
+    "total_tokens": 3164,
+    "estimated_cost_usd": 0.001028,
+    "duration_sec": 42.4,
+    "timestamp": "2026-12-24T07:12:24.420087+00:00"
   },
   "crewai": {
     "framework": "crewai",

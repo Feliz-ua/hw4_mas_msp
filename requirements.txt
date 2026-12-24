@@ -16,3 +16,6 @@ crewai[litellm]>=1.0.0
 
 # Google ADK — третій фреймворк 
 google-adk>=1.0.0
+
+# Оцінка якості (deepeval) та Red Teaming (DeepTeam / deepeval.red_team) 
+deepeval>=3.0.0
